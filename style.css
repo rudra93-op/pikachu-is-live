@@ -1,0 +1,123 @@
+*{
+margin: 0%;
+padding: 0%;
+box-sizing: border-box;
+}
+html,
+body{
+height: 100%;
+width: 100%;
+}
+#box1{
+    height: 100%;
+    width: 60%;
+    background-color: oklab(84.971% -0.0113 0.17111);
+    
+   }
+#box2{
+    height: 100%;
+    width: 40%;
+    background-color: rgb(255, 241, 181);
+    position: absolute;
+       right:0px;
+       top: 0px;
+} 
+h5{
+    color: black;
+    padding-left: 5.5%;
+    padding-top: 20%;
+    font-size: 14px;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif ;
+    letter-spacing: 5px;
+    word-spacing: 4px;
+}
+h1{
+    color: black;
+    font-size: 130px;
+    padding-left: 5%;
+    font-weight: 700;
+    letter-spacing: 2px;
+    
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+h6{
+    padding-left: 5%;
+    font-size: 18px;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: rgb(92, 81, 81);
+    font-weight: 400;
+    line-height: 1.5;
+}
+h4{
+    color: black;
+    font-size: 15px;
+    padding-left: 5%;
+    padding-top: 3%;
+
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    letter-spacing: 3px;
+}
+
+#logo{
+    height: 100%;
+    width: 100%;
+    background-image: url(./logo.png);
+    background-repeat: no-repeat;
+    position: absolute;
+    background-size: 9%;
+    background-position: top;
+    top: 1px;
+    right: 44%;
+
+    
+    
+}
+
+#pika{
+    height: 85%;
+    width: 75%;
+    background-image: url(./pikachu.png);
+    position: absolute;
+    background-repeat: no-repeat;
+    background-position: center;
+        right: -27px;
+        top: 50px;
+    background-size: contain;
+
+}
+#ball{
+    height: 100%;
+    width: 100%;
+    background-image: url(./ball.png);
+    background-repeat: no-repeat;
+    position: absolute;
+    background-position: bottom;
+    top: 1px;
+    right: 42%;
+    background-size: 13%;
+    
+}
+#menu{
+    height: 100%;
+    width: 100%;
+    background-image: url(./menu.png);
+    background-repeat:no-repeat;
+    background-position: top;
+    background-size: 3%;
+    position: absolute;
+    top: 40px;
+    left: 45%;
+}
+#scroll{
+    height: 100%;
+    width: 100%;
+    background-image: url(./scroll.png);
+    background-repeat: no-repeat;
+    background-size: 2%;
+    position: absolute;
+    background-position: center;
+    top: 10px;
+    left: 47%;
+
+
+}
